@@ -1,0 +1,1 @@
+Welcome to the FrozenBox_Vanilla_Pack wiki!
